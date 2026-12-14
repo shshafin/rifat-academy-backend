@@ -2,8 +2,8 @@ const { MongoClient } = require("mongodb");
 const fs = require("fs");
 const path = require("path");
 
-const MONGO_URI =
-  "mongodb+srv://shafinsadnan08_db_user:GtertZG5SPLEeTx9@cluster0.kz9hwgz.mongodb.net/?appName=Cluster0";
+const MONGO_URI = process.env.MONGO_URI;
+if (!MONGO_URI) throw new Error("Set MONGO_URI before running this script");
 const DB_NAME = "rifatacademy";
 const JSON_PATH =
   "C:/Users/Shafin 07/Downloads/wp-nodejs-relational-export-2026-04-22-081241.json";
